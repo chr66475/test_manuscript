@@ -15,7 +15,6 @@ format:
   mdpi-pdf: default
   docx: default
   jats: default
-  date: "August 2, 2025"
 mdpi_journal: vaccines
 article_status: submit
 

@@ -1,0 +1,29 @@
+project:
+  type: manuscript
+
+manuscript:
+  article: index.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc-location: left
+    comments:
+      hypothesis: true
+    citations-hover: true
+    crossrefs-hover: true
+  mdpi-pdf: default
+  docx: default
+  jats: default
+  date: "August 2, 2025"
+mdpi_journal: vaccines
+article_status: submit
+
+  # (other formats)
+  # pdf: default
+
+execute:
+  freeze: true
+
+
+
